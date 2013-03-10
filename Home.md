@@ -16,7 +16,7 @@ Here's a sample [fan-made video][video].
 
 NOTE : This is not an official video, but one made by a fan. An official one will be posted in a while.
 
-**Before reporting a bug, please check the [FAQ](/wiki/FAQ). To report a bug, or make a suggestion, use the [Tickets][tickets] page on BukkitDev.**
+**Before reporting a bug, please check the [FAQ](FAQ). To report a bug, or make a suggestion, use the [Tickets][tickets] page on BukkitDev.**
 
 
 If you like what I do, please [![Donate button][paypalimage]][paypal]
@@ -38,7 +38,7 @@ Features
 *    Compatible with several plugins, such as WorldGuard, Factions, LWC or Lockette
 *    Complete Anti-griefing set of features : block lava, tnt, any block, pvp, monster eggs, fire, fire spread, etc...
 
-[Full list of features](/wiki/features).
+[Full list of features](wiki/features).
 
 Permissions
 ------
