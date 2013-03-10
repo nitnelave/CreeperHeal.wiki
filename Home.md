@@ -23,7 +23,7 @@ If you like what I do, please [![Donate button][paypalimage]][paypal]
 
 Configuration
 -------
-* [Configuration Guide](wiki/Configuration Guide).
+* [Configuration Guide](wiki/Configuration-Guide).
 * [Default Config files][defaultconfig]. 
 
 Installation
