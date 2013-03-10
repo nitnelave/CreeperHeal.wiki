@@ -16,14 +16,14 @@ Here's a sample [fan-made video][video].
 
 NOTE : This is not an official video, but one made by a fan. An official one will be posted in a while.
 
-**Before reporting a bug, please check the [FAQ](FAQ). To report a bug, or make a suggestion, use the [Tickets][tickets] page on BukkitDev.**
+**Before reporting a bug, please check the [FAQ](wiki/FAQ). To report a bug, or make a suggestion, use the [Tickets][tickets] page on BukkitDev.**
 
 
 If you like what I do, please [![Donate button][paypalimage]][paypal]
 
 Configuration
 -------
-* [Configuration Guide](/wiki/configuration/guide).
+* [Configuration Guide](wiki/Configuration Guide).
 * [Default Config files][defaultconfig]. 
 
 Installation
@@ -44,12 +44,12 @@ Permissions
 ------
 Supports native Bukkit perms and bPermissions.
 
-[List of Permissions](/wiki/permissions).
+[List of Permissions](wiki/Permissions).
 
 Commands
 ----
 All commands can be accessed via the /CreeperHeal command, with a default alias of /ch (this can be changed in the advanced config).
-See the [Command List](/wiki/commands).
+See the [Command List](wiki/Commands).
 
 API for developers
 ---
