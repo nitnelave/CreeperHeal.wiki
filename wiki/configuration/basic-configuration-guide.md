@@ -27,4 +27,4 @@ These settings are in the config.yml in your worlds' folder.
 * **replace-above-limit-only** : if true, only damage above the *replace-limit* will be replaced.
 * **replace-limit** : the limit
 
-[Back to the configuration guide](/wiki/configuration/guide)
+[Back to the configuration guide](configuration-guide)

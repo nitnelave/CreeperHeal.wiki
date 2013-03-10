@@ -36,4 +36,4 @@ These settings are in the advanced.yml in your worlds' folder.
 * **protected-list**: List of block types to protect (in the same format as the restrict lists).
 * **factions**: To use with the Factions plugin. If the settings are set to true, the explosions in wilderness or territory are ignored by CreeperHeal (blocks are destroyed normally).
 
-[Back to the Configuration guide](/wiki/configuration/guide)
+[Back to the Configuration guide](configuration-guide)
