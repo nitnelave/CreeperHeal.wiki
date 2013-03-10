@@ -14,6 +14,6 @@ There is also a folder for each of the worlds, with 3 files in each, for the wor
 * **grief.yml** : Grief control options.
 
 ***
-#### [Basic Configuration Guide](/wiki/configuration/basic)
-#### [Advanced Configuration Guide](/wiki/configuration/advanced)
-#### [Grief Configuration Guide](/wiki/configuration/grief)
+#### [Basic Configuration Guide](basic-configuration-guide)
+#### [Advanced Configuration Guide](advanced-configuration-guide)
+#### [Grief Configuration Guide](grief-configuration-guide)
