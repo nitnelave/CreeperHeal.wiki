@@ -61,4 +61,4 @@ See the [Javadoc][javadoc].
 [defaultconfig]: https://github.com/nitnelave/CreeperHeal/blob/master/src/main/resources
 [paypal]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5DSJCTVN7JBW4
 [paypalimage]: https://www.paypal.com/en_US/i/btn/btn_donate_SM.gif
-[javadoc]: 
+[javadoc]: http://nitnelave.github.com/CreeperHeal/apidoc/
