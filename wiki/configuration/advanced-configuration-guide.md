@@ -7,7 +7,11 @@ These settings are more delicate to manipulate. Do not change them on a producti
 
 These settings are in the advanced.yml at the root of your CreeperHeal directory.
 * **command-alias**: If the /ch command conflicts with another plugin, you can change it here.
-* **lightweight-mode**: Skip some tests. The plugin is slightly faster, but the replacement quality is somehow degraded, especially concerning vines, leaves and falling blocks (sand, gravel). default false.
+* **performance**: Different features that can be disabled for a small boost in performance.
+    * **replace-rails-correctly**: Prevent rails form getting messed up when replaced (they automatically connect as if newly placed, which ruins tracks if disabled)
+    * **save-suffocating-mobs**: If true, all living creature buried by blocks getting replaced will be saved. Otherwise, just players.
+    * **keep-leaves-vines**: Prevent leaves and vines from disappearing after an explosion/fire has destroyed the tree trunk/supporting block.
+    * **sort-exploded-blocks-by-distance**: If enabled, blocks are replaced from the bottom layer to the top, but also from the outside to the inside of the explosion, making for nicer replacements.
 * **wait-before-burn-again**: Delay (in s) for which a burnt block is immune to fire after replacement. default 240.
 * **prevent-block-fall**: If true, blocks that should fall because their support was blown up will not fall. Provides for nicer replacement. defaults true.
 * **overwrite-blocks**: If true, the blocks placed in an explosion hole will be dropped when the explosion is replaced.
