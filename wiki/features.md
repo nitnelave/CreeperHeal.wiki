@@ -1,7 +1,7 @@
 Features
 ====
 
-Almost very feature listed is configurable.
+Almost every feature listed is configurable.
 
 ### Terrain healing
 *    Heals terrain damage from explosions, block per block. Blocks are replaced from bottom up, the furthest ones first.
@@ -18,6 +18,7 @@ Almost very feature listed is configurable.
 *    You can drop the blocks that get destroyed, with a chance percentage.
 *    You can configure obsidian to have a chance to be destroyed.
 *    Prevent silverfish from destroying their spawning block when reacting to an attack. The block is instead replaced by its natural equivalent.
+*    Several performance settings to shift towards a light-weight plugin.
 
 
 ### Configuration
