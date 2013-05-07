@@ -20,6 +20,8 @@ These settings are in the advanced.yml at the root of your CreeperHeal directory
 * **distance-near**: Distance, in blocks, that is considered near when replacing nearby explosions. default 20
 * **prevent-chain-reaction**: If enabled, TNT blocks in an explosion will not explode. Default false.
 * **obsidian**: Gives the possibility to explode obsidian blocks. If explode is set to true, for every explosion, every obsidian block in the radius will have the defined chance of exploding. default false, 5, 20
+* **replace-silverfish-blocks**: If enabled, blocks destroyed by silverfish spawning will be replaced.
+* **join-nearby-explosions**: If enabled, explosions happening next to each other will be joined in one big explosion. This enables to have nicer replacements in big craters, but the replacement are slower (as fast as for one explosion, except that the damage is greater). _Requires performance.keep-leaves-vines._
 * **log-warnings**: When a warning is issued for griefing, log that message to the log file. default true.
 * **verbose-level**: Verbosity level of the messages. 1 for standard messages, 0 for critical messages only. default 1
 * **debug-messages**: Display debug messages. Not recommended.
