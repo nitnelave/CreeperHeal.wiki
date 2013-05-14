@@ -9,8 +9,8 @@ CreeperHeal.* : Master permission, gives access to everything, to be given only 
 ### Command permissions
 * CreeperHeal.admin - - - Gives access to every commands (including configuration ones)
 * CreeperHeal.heal - - - Gives access to the /ch heal command and all its derivative (healBurnt, healNear)
-* CreeperHeal.healNear.self - - - Gives access the the healNear command, (heal the explosions nearby) but only around yourself
-* CreeperHeal.healNear.all - - - Allows to healNear <somebody>
+* CreeperHeal.heal.near.self - - - Gives access the the healNear command, (heal the explosions nearby) but only around yourself
+* CreeperHeal.heal.near.all - - - Allows to healNear <somebody>
 
 ### Anti-griefing
 #### Bypass
