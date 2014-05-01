@@ -18,3 +18,4 @@ There is also a folder for each of the worlds, with 3 files in each, for the wor
 #### [Basic Configuration Guide](basic-configuration-guide)
 #### [Advanced Configuration Guide](advanced-configuration-guide)
 #### [Grief Configuration Guide](grief-configuration-guide)
+#### [Block Transformation Guide (replace.yml)](block-transformation-guide)
