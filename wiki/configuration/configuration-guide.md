@@ -12,6 +12,7 @@ There is also a folder for each of the worlds, with 3 files in each, for the wor
 * **config.yml** : Basic world setttings (which explosions are replaced...)
 * **advanced.yml** : Advanced world settings (protected/blacklisted blocks, etc...)
 * **grief.yml** : Grief control options.
+* **replace.yml** : Block transformation list.
 
 ***
 #### [Basic Configuration Guide](basic-configuration-guide)
