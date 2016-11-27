@@ -11,7 +11,7 @@ FAQ
 <dt>Can I turn it off on one world?</dt>
 <dd>Just set the Creeper, TNT, fire, etc, settings to false in this world's config.yml</dd>
 
-<dt>How can I protect such block from exploding?</dt>
+<dt>How can I protect a type of block from exploding?</dt>
 <dd>Simply add its block ID to the list of protected block IDs in every world. See <a href="advanced-configuration-guide">Advanced Configuration Guide</a>.</dd>
 </dl>
 
