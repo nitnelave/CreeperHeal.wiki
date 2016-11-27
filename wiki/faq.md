@@ -5,9 +5,6 @@ FAQ
   <dt> The /ch command conflicts with HeroChat. What should I do? </dt>
   <dd>In the config.yml file, you can change the "alias" setting to whatever you want (for example "cr") and it will change CreeperHeal's command (e.g. /cr heal).</dd>
 
-<dt>I don't want to update to the new version because I'm afraid to lose all of the settings I had with the pervious one! </dt>
-<dd>Don't worry, the new version has a migration tool, you won't lose any of your settings.</dd>
-
 <dt>I set the warn lava setting to true, but I don't get any warnings!</dt>
 <dd>You have to give yourself the permission. CreeperHeal.* gives you all the permissions except for the "warn" ones, to avoid message spamming.</dd>
 
